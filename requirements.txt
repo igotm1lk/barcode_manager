@@ -1,0 +1,15 @@
+# Barcode Manager - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core barcode generation
+python-barcode==0.15.1
+Pillow==10.0.1
+
+# Excel integration
+openpyxl==3.1.2
+
+# GUI framework (usually included with Python)
+# tkinter - built-in with Python
+
+# Optional: For enhanced functionality
+# requests==2.31.0  # For online barcode lookup (if needed)

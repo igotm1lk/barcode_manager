@@ -1,0 +1,15 @@
+{
+  "excel_path": "C:\\Users\\Admin\\Documents\\Barcode Reader in Python\\scanner.xlsx",
+  "barcode_dir": "C:\\Users\\Admin\\Documents\\Barcode Reader in Python\\Barcodes",
+  "default_its_start": 6433340,
+  "window_width": 800,
+  "window_height": 900,
+  "font_family": "Segoe UI",
+  "title_font_size": 18,
+  "label_font_size": 11,
+  "entry_font_size": 10,
+  "button_font_size": 11,
+  "auto_save": true,
+  "backup_excel": true,
+  "max_backups": 5
+}
